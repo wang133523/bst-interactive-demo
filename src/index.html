@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>二叉搜索树交互演示</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <div class="card">
+    <h1 id="page-title"></h1>
+    <p class="desc" id="subtitle"></p>
+  </div>
+
+  <div class="card">
+    <h2 id="heading"></h2>
+    <div class="split" id="items"></div>
+  </div>
+</div>
+<script src="js/common.js"></script>
+<script>
+// 首页文字同样来自 data/index.json
+(function () {
+  loadData('../data/index.json', null).then((data) => {
+    if (!data) return;
+    document.getElementById('page-title').textContent = data.h1;
+    document.getElementById('subtitle').textContent = data.subtitle;
+    document.getElementById('heading').textContent = data.heading;
+    const box = document.getElementById('items');
+    box.innerHTML = '';
+    data.items.forEach((it, i) => {
+      const d = document.createElement('div');
+      d.innerHTML =
+        '<h3>' + it.name + '</h3>' +
+        '<p class="desc">' + it.desc + '</p>' +
+        '<p><b>' + it.interaction + '</b></p>' +
+        '<p><a href="' + it.link + '"><button>' + it.button + '</button></a></p>';
+      box.appendChild(d);
+      // 第3个换行（独占一行）
+      if (i === 2) {
+        const br = document.createElement('div');
+        br.style.marginTop = '16px';
+        box.appendChild(br);
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>

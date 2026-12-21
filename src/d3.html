@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>难点3·插入顺序对树形态的影响</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <div class="card">
+    <h1></h1>
+    <p class="desc" id="d3-desc"></p>
+
+    <div class="controls">
+      <label><span id="n-label-text"></span><input type="range" id="n"></label>
+      <span id="n-label"></span>
+    </div>
+    <div class="controls">
+      <label><span id="mode-label"></span>
+        <select id="mode"></select>
+      </label>
+      <button id="btn-rerandom"></button>
+    </div>
+
+    <div class="stats">
+      <div class="stat-item"><span id="metric-height"></span><b id="stat-height">-</b></div>
+      <div class="stat-item"><span id="metric-asl"></span><b id="stat-asl">-</b></div>
+      <div class="stat-item"><span id="metric-seq"></span><b id="stat-seq">-</b></div>
+    </div>
+
+    <canvas id="cv" width="800" height="360"></canvas>
+
+    <div id="step-info"></div>
+  </div>
+</div>
+
+<script defer src="js/common.js"></script>
+<script defer src="js/d3.js"></script>
+</body>
+</html>
