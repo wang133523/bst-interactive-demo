@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>难点1·插入比较路径</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <div class="card">
+    <h1 id="page-title"></h1>
+    <p class="desc" id="d1-desc"></p>
+
+    <div class="controls">
+      <label><span id="insert-label"></span><input type="number" id="insert-val" value="45"></label>
+      <button id="btn-reset-tree"></button>
+    </div>
+
+    <canvas id="cv" width="800" height="360"></canvas>
+
+    <div class="controls">
+      <button id="btn-play"></button>
+      <button id="btn-pause" disabled></button>
+      <button id="btn-prev" disabled></button>
+      <button id="btn-step" disabled></button>
+      <button id="btn-reset"></button>
+      <label><span id="speed-label"></span><input type="range" id="speed"></label>
+      <span id="speed-show"></span>
+    </div>
+
+    <div id="progress"></div>
+    <div id="step-info"></div>
+  </div>
+</div>
+
+<script defer src="js/common.js"></script>
+<script defer src="js/d1.js"></script>
+</body>
+</html>

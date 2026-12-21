@@ -1,0 +1,31 @@
+{
+  "title": "插入时比较路径的走向",
+  "title_h1": "难点1·插入时比较路径的走向（步进推演型）",
+  "intro": "从根开始，每一步都在跟当前节点比较一次：小往左，大往右。",
+  "desc": "学习者知道\"比大往右、比小往左\"，但说不出每一步在跟谁比。点\"单步前进\"，观察高亮节点与走向箭头——每一步都是一次明确的比较。",
+  "initial": "点击\"播放\"或\"单步前进\"开始演示。",
+  "ready": "准备插入 {val}。共 {n} 步，点\"播放\"或\"单步前进\"。",
+  "exist": "{val} = {node}：树中已存在该值，插入结束。",
+  "step_left": "{val} < {node}：往左子树走（当前节点 {node}）。",
+  "step_right": "{val} > {node}：往右子树走（当前节点 {node}）。",
+  "step_insert": "走到空位置了，在这个位置插入新节点 {val}（绿色虚线圈为待插入位置）。",
+  "step_line": "第 {i}/{total} 步：{text}",
+  "done": "完成！插入路径共经过 {n} 次比较，新节点 {val} 已落到树中。",
+  "progress": "进度：{i} / {total} 帧 · {state}",
+  "playing": "播放中",
+  "paused": "已暂停",
+  "controls": {
+    "insert_label": "插入关键字",
+    "reset_tree": "重置示例树",
+    "play": "播放",
+    "pause": "暂停",
+    "prev": "上一步",
+    "step": "单步前进",
+    "reset": "重置",
+    "speed": "速度",
+    "speed_min": 300,
+    "speed_max": 2000,
+    "speed_step": 100,
+    "speed_default": 1000
+  }
+}

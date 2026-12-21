@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>难点2·双孩子删除替换</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <div class="card">
+    <h1></h1>
+    <p class="desc" id="d2-desc"></p>
+
+    <div class="controls">
+      <label><span id="target-label"></span>
+        <select id="target-select"></select>
+      </label>
+      <button id="btn-restart" class="secondary"></button>
+    </div>
+
+    <canvas id="cv" width="800" height="360"></canvas>
+
+    <h2 id="choose-heading"></h2>
+    <div class="candidate-row" id="candidates"></div>
+
+    <div class="feedback" id="feedback"></div>
+    <div id="score"></div>
+    <div id="step-info"></div>
+  </div>
+</div>
+
+<script defer src="js/common.js"></script>
+<script defer src="js/d2.js"></script>
+</body>
+</html>
